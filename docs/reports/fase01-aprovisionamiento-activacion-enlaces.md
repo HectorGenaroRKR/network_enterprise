@@ -298,8 +298,9 @@ write memory
 
 ***show interfaces description***
 
->[!NOTE] Muestra todas las interfaces junto con su estado (`Status / Protocol`) y la etiqueta configurada en `Description`.
->Los puertos habilitados deben aparecer como `up / up` (los no utilizados seguirán en `admin down / down`) y deben coincidir con el equipo destino documentado.
+> [!NOTE]
+> Muestra todas las interfaces junto con su estado (`Status / Protocol`) y la etiqueta configurada en `Description`.
+> Los puertos habilitados deben aparecer como `up / up` (los no utilizados seguirán en `admin down / down`) y deben coincidir con el equipo destino documentado.
 
 #### HQ-CMX-RTR01
 
@@ -448,7 +449,8 @@ HQ-CMX-SWA03#
 ```
 
 ***show cdp neighbors***
->[!NOTE] Confirma que el cableado físico coincide con las descripciones configuradas, mostrando el `hostname` real del equipo conectado al otro extremo y el puerto exacto donde se recibió.
+> [!NOTE]
+> Confirma que el cableado físico coincide con las descripciones configuradas, mostrando el `hostname` real del equipo conectado al otro extremo y el puerto exacto donde se recibió.
 
 #### HQ-CMX-SWC01
 
